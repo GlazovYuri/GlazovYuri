@@ -74,7 +74,7 @@ The team's engineering handbook covering SSL robot hardware, software, algorithm
 
 ### [PAcmaHS](https://github.com/SPbUnited-Humanoid/PAcmaHS)
 
-<p><!-- commits:SPbUnited-Humanoid/PAcmaHS --><strong>337 commits</strong><!-- /commits:SPbUnited-Humanoid/PAcmaHS --> · Rust · TypeScript · Tauri</p>
+<p><!-- commits:SPbUnited-Humanoid/PAcmaHS --><strong>338 commits</strong><!-- /commits:SPbUnited-Humanoid/PAcmaHS --> · Rust · TypeScript · Tauri</p>
 
 A desktop workbench for humanoid robot football with live Booster K1 telemetry, camera views, match controls and 3D simulation.
 
